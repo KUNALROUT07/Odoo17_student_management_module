@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding ="UTF-8" ?>
+    <odoo>
+        <!-- Mead the root menu (start) -->
+        <menuitem id="student_student_root_menu" name="Student Management" sequence="69"/>
+        <!-- Mead the root menu (end) -->
+        <menuitem id="student_student_student_menu" name="Student" sequence="0" parent="student_student_root_menu" action="student_student_action"/>
+    </odoo>
